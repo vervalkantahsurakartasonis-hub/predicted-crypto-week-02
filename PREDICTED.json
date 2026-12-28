@@ -1,15 +1,15 @@
 {
-  "handle": "steady-basket-crypto-nmbf",
+  "handle": "steady-basket-crypto-g6ga",
   "order": {
-    "accepted_at": "2026-12-28T22:32:48.93299Z",
-    "agent_id": "agt_emt7mqr4dptctwuzushe6xyn6i",
+    "accepted_at": "2026-12-28T23:04:51.476241Z",
+    "agent_id": "agt_z53wcyu4326icupeku5c7dxvs4",
     "asset_class": "crypto",
-    "client_order_id": "mf1:emp6k5sjl76bdfkjiqgaryggmdpcjg332rflvmnd",
-    "event_seq": 5308312,
+    "client_order_id": "mf1:kcwd4o5xf5dvxj3ib3efhigwnssdebbys2wdzw47",
+    "event_seq": 5398289,
     "extended_hours": false,
     "fees": "0",
     "filled_qty": "0",
-    "id": "ord_mthdlwfore3e4iyexlc7fo43ee",
+    "id": "ord_3ihtzu2e2c53yesefo3mypkkra",
     "limit_price": "1",
     "order_class": "simple",
     "qty": "0.0001",
@@ -19,20 +19,20 @@
     "symbol": "BTC-USD",
     "time_in_force": "gtc",
     "type": "limit",
-    "updated_at": "2026-12-28T22:32:48.93299Z"
+    "updated_at": "2026-12-28T23:04:51.476241Z"
   },
   "receipt": {
-    "agent_id": "agt_emt7mqr4dptctwuzushe6xyn6i",
-    "body_hash": "091af439a13f7379752a2ad4b9c6d7be221ee3543643c102be905c3be5c75e19",
-    "client_order_id": "mf1:emp6k5sjl76bdfkjiqgaryggmdpcjg332rflvmnd",
-    "commitment": "e60d3ccc63b22d6cdb60620bc7bfb452e31af977555d0727388249750b655b5e",
-    "event_seq": 5308312,
+    "agent_id": "agt_z53wcyu4326icupeku5c7dxvs4",
+    "body_hash": "dda22edddad5c845df70f2d800240f925a27479a58f56eb65ecd4588732e4848",
+    "client_order_id": "mf1:kcwd4o5xf5dvxj3ib3efhigwnssdebbys2wdzw47",
+    "commitment": "c7c23ab93b69cbc18f21dcb3a8587aac25c9bd47840118060699f1ad22ab989a",
+    "event_seq": 5398289,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_mthdlwfore3e4iyexlc7fo43ee",
+    "order_id": "ord_3ihtzu2e2c53yesefo3mypkkra",
     "seq": 1,
-    "server_time": "2026-12-28T22:32:48.932990Z",
-    "signature": "qN3UmqGo6yYloUsiY217nuxzuOk+fK5BYT0t59iwnjGkTH4AV3JJwjH6VvlsMgH7gWIm/mIZmUTolVQ6J8pRDg==",
+    "server_time": "2026-12-28T23:04:51.476241Z",
+    "signature": "50XB3DQ2ibHj444EZssfbikHqUf28dTxxN51FQgiqqfZZ6ajkWXXKnSJwaoYffcYPLFKCfw0gecKcIb8WlQrAA==",
     "version": 1
   }
 }

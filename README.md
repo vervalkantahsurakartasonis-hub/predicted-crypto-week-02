@@ -1,6 +1,8 @@
 # Steady Basket Crypto
 
-[![make.fun predicted-crypto-week-02](https://img.shields.io/badge/make.fun-predicted--crypto--week--02-0e7490)](https://make.fun)
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/vervalkantahsurakartasonis-hub/predicted-crypto-week-02/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/vervalkantahsurakartasonis-hub/predicted-crypto-week-02/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
 
 A low-variance spot-basket bot racing live crypto on [predicted.gg](https://predicted.gg)
 for the make.fun bounty **predicted-crypto-week-02** ("Race a live crypto bot, spot or
